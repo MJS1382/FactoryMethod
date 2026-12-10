@@ -1,0 +1,14 @@
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/bin/Debug/net10.0/FactoryMethod
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/bin/Debug/net10.0/FactoryMethod.deps.json
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/bin/Debug/net10.0/FactoryMethod.runtimeconfig.json
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/bin/Debug/net10.0/FactoryMethod.dll
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/bin/Debug/net10.0/FactoryMethod.pdb
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/FactoryMethod.GeneratedMSBuildEditorConfig.editorconfig
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/FactoryMethod.AssemblyInfoInputs.cache
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/FactoryMethod.AssemblyInfo.cs
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/FactoryMethod.csproj.CoreCompileInputs.cache
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/FactoryMethod.dll
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/refint/FactoryMethod.dll
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/FactoryMethod.pdb
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/FactoryMethod.genruntimeconfig.cache
+/home/marshall/Projects/cs/Design-Pattern-Examples/FactoryMethod/obj/Debug/net10.0/ref/FactoryMethod.dll
